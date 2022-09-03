@@ -16,7 +16,3 @@
 
 * [PR](https://github.com/conqueror-G/Mars-monitoring-system/wiki/PR-%EC%84%9C%EC%8B%9D)
 
-### 🕺 Meeting
-
-* [Daily Scrum](1)
-* [Weekly](1)
